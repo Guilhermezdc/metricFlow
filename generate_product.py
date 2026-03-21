@@ -300,6 +300,31 @@ BQ_SCHEMAS = {
 
 def load_to_bq(client, project, dataset, table_name, df):
     table_ref  = f"{project}.{dataset}.{table_name}"
+
+    # Converter TODAS as colunas de string para tipos apropriados
+    df = df.copy()
+    for field in BQ_SCHEMAS[table_name]:
+        col = field.name
+        if col not in df.columns:
+            continue
+
+        if field.field_type in ("TIMESTAMP", "DATE"):
+            # Converter strings ISO para datetime, mantendo NaT para None
+            df[col] = df[col].apply(
+                lambda x: pd.Timestamp(x, tz='UTC') if x is not None and isinstance(x, str) else (pd.NaT if x is None else x)
+            )
+        elif field.field_type == "INT64":
+            # Converter para int, mantendo dados válidos
+            df[col] = df[col].apply(
+                lambda x: int(x) if x is not None and isinstance(x, (int, str)) and str(x).strip() else 0
+            )
+        elif field.field_type == "FLOAT64":
+            # Converter para float
+            df[col] = pd.to_numeric(df[col], errors='coerce')
+        elif field.field_type == "BOOL":
+            # Converter para bool
+            df[col] = df[col].astype(bool)
+
     job_config = bigquery.LoadJobConfig(
         schema=BQ_SCHEMAS[table_name],
         write_disposition=bigquery.WriteDisposition.WRITE_TRUNCATE,

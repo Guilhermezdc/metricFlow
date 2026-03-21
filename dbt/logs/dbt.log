@@ -1,13 +1,139 @@
-==================== 2026-03-20T22:52:56.669062Z | 019d0d73-a7db-7230-81dd-c66a7d3e01e0 ====================
-22:52:56.669184 [info ]: Installing dbt project and profile setup
-22:52:56.670457 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
-22:52:56.670529 [info ]: Success Project created successfully!
-22:52:56.670546 [info ]: Info Project name: jaffle_shop
-22:52:56.670558 [info ]: Info Project directory: jaffle_shop
-22:52:56.670573 [info ]: Info Setting up your profile...
-22:52:56.670748 [info ]: Info Creating new profile...
-22:53:00.244203 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
-23:05:09.670451 [error]: dbt1001: Failed to get input for keyfile: IO error: read interrupted
-23:05:10.688857 [info ]: 
-==================== Execution Summary =====================
-Finished 'init' with 1 error [12m 14s]
+[0m10:28:29.192458 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x785fb71e27e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x785fb6f633e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x785fb77d85c0>]}
+
+
+============================== 10:28:29.197465 | d50293ec-433f-4c6b-af17-7fbb518ae6e7 ==============================
+[0m10:28:29.197465 [info ] [MainThread]: Running with dbt=1.11.7
+[0m10:28:29.198014 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'quiet': 'False', 'empty': 'None', 'profiles_dir': '/home/guilherme-stefano/.dbt', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'printer_width': '80', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'write_json': 'True', 'fail_fast': 'False', 'version_check': 'True', 'no_print': 'None', 'warn_error': 'None', 'partial_parse': 'True', 'target_path': 'None', 'debug': 'False', 'indirect_selection': 'eager', 'introspect': 'True', 'log_format': 'default', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m10:28:29.215409 [info ] [MainThread]: Creating dbt configuration folder at /home/guilherme-stefano/.dbt
+[0m10:28:40.898296 [debug] [MainThread]: Starter project path: /home/guilherme-stefano/Documents/metricFlow/venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m10:28:40.903421 [info ] [MainThread]: 
+Your new dbt project "metricFlow" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:28:40.904114 [info ] [MainThread]: Setting up your profile.
+[0m10:29:40.997883 [info ] [MainThread]: Profile metricFlow written to /home/guilherme-stefano/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m10:29:41.001282 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 71.86214, "process_in_blocks": "54280", "process_kernel_time": 0.310729, "process_mem_max_rss": "212060", "process_out_blocks": "80", "process_user_time": 2.938979}
+[0m10:29:41.005744 [debug] [MainThread]: Command `dbt init` succeeded at 10:29:41.005029 after 71.87 seconds
+[0m10:29:41.008974 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x785f8ff3ed50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x785f8fd29520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x785f8f815f40>]}
+[0m10:29:41.011388 [debug] [MainThread]: Flushing usage events
+[0m10:29:41.663852 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:31:29.906690 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73e862c0f230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73e862c0f830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73e86332be30>]}
+
+
+============================== 10:31:29.909643 | 2ad16089-19eb-4ec5-a4bb-ed80853ab9b5 ==============================
+[0m10:31:29.909643 [info ] [MainThread]: Running with dbt=1.11.7
+[0m10:31:29.910193 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'quiet': 'False', 'introspect': 'True', 'use_colors': 'True', 'printer_width': '80', 'warn_error': 'None', 'invocation_command': 'dbt debug --connection', 'use_experimental_parser': 'False', 'static_parser': 'True', 'write_json': 'True', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'log_path': 'logs', 'debug': 'False', 'no_print': 'None', 'empty': 'None', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'profiles_dir': '/home/guilherme-stefano/.dbt', 'partial_parse': 'True', 'cache_selected_only': 'False'}
+[0m10:31:29.919714 [info ] [MainThread]: dbt version: 1.11.7
+[0m10:31:29.920213 [info ] [MainThread]: python version: 3.12.3
+[0m10:31:29.920639 [info ] [MainThread]: python path: /home/guilherme-stefano/Documents/metricFlow/venv/bin/python3
+[0m10:31:29.921057 [info ] [MainThread]: os info: Linux-6.17.0-19-generic-x86_64-with-glibc2.39
+[0m10:31:31.192538 [info ] [MainThread]: Using profiles dir at /home/guilherme-stefano/.dbt
+[0m10:31:31.193049 [info ] [MainThread]: Using profiles.yml file at /home/guilherme-stefano/.dbt/profiles.yml
+[0m10:31:31.193419 [info ] [MainThread]: Using dbt_project.yml file at /home/guilherme-stefano/Documents/metricFlow/dbt/dbt_project.yml
+[0m10:31:31.193815 [info ] [MainThread]: adapter type: bigquery
+[0m10:31:31.194168 [info ] [MainThread]: adapter version: 1.11.1
+[0m10:31:31.194587 [info ] [MainThread]: Skipping steps before connection verification
+[0m10:31:31.194957 [info ] [MainThread]: Connection:
+[0m10:31:31.195323 [info ] [MainThread]:   method: oauth
+[0m10:31:31.195705 [info ] [MainThread]:   database: project-1ef504b5-47b2-41f7-999
+[0m10:31:31.196052 [info ] [MainThread]:   execution_project: project-1ef504b5-47b2-41f7-999
+[0m10:31:31.196397 [info ] [MainThread]:   schema: metricFlow
+[0m10:31:31.196780 [info ] [MainThread]:   location: US
+[0m10:31:31.197126 [info ] [MainThread]:   priority: interactive
+[0m10:31:31.197502 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m10:31:31.197896 [info ] [MainThread]:   impersonate_service_account: None
+[0m10:31:31.198299 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m10:31:31.198745 [info ] [MainThread]:   job_retries: 1
+[0m10:31:31.199177 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m10:31:31.199536 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m10:31:31.199903 [info ] [MainThread]:   timeout_seconds: 300
+[0m10:31:31.200271 [info ] [MainThread]:   client_id: None
+[0m10:31:31.200650 [info ] [MainThread]:   token_uri: None
+[0m10:31:31.201052 [info ] [MainThread]:   compute_region: None
+[0m10:31:31.201570 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m10:31:31.202099 [info ] [MainThread]:   gcs_bucket: None
+[0m10:31:31.202503 [info ] [MainThread]:   dataproc_batch: None
+[0m10:31:31.203047 [info ] [MainThread]: Registered adapter: bigquery=1.11.1
+[0m10:31:31.332329 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m10:31:31.332783 [debug] [MainThread]: On debug: select 1 as id
+[0m10:31:31.333164 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:31:33.135072 [debug] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=project-1ef504b5-47b2-41f7-999&j=bq:US:5b5d70ae-a2ce-4205-82f5-3276fba87639&page=queryresults
+[0m10:31:33.491081 [debug] [MainThread]: SQL status: OK in 0.355 seconds
+[0m10:31:33.803948 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m10:31:33.804427 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:31:33.804828 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </home/guilherme-stefano/Documents/metricFlow/dbt/dbt_project.yml> not found
+
+[0m10:31:33.805406 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 3.9507551, "process_in_blocks": "2528", "process_kernel_time": 0.350548, "process_mem_max_rss": "220372", "process_out_blocks": "24", "process_user_time": 3.108998}
+[0m10:31:33.805925 [debug] [MainThread]: Command `dbt debug` failed at 10:31:33.805836 after 3.95 seconds
+[0m10:31:33.806323 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:31:33.806786 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73e8669b3ce0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73e86229dcd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73e83b258980>]}
+[0m10:31:33.807219 [debug] [MainThread]: Flushing usage events
+[0m10:31:34.399058 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:32:30.842591 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74376e4ec740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74376ee9bf80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74376ebeda30>]}
+
+
+============================== 10:32:30.845347 | d85ecaf4-bb55-44f3-a330-ca4b346cf98c ==============================
+[0m10:32:30.845347 [info ] [MainThread]: Running with dbt=1.11.7
+[0m10:32:30.845918 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'debug': 'False', 'log_cache_events': 'False', 'invocation_command': 'dbt debug --connection', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'write_json': 'True', 'cache_selected_only': 'False', 'printer_width': '80', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'log_path': 'logs', 'use_experimental_parser': 'False', 'warn_error': 'None', 'profiles_dir': '/home/guilherme-stefano/.dbt', 'version_check': 'True', 'use_colors': 'True', 'quiet': 'False', 'no_print': 'None', 'fail_fast': 'False', 'empty': 'None'}
+[0m10:32:30.853728 [info ] [MainThread]: dbt version: 1.11.7
+[0m10:32:30.854200 [info ] [MainThread]: python version: 3.12.3
+[0m10:32:30.854658 [info ] [MainThread]: python path: /home/guilherme-stefano/Documents/metricFlow/venv/bin/python3
+[0m10:32:30.855126 [info ] [MainThread]: os info: Linux-6.17.0-19-generic-x86_64-with-glibc2.39
+[0m10:32:32.116964 [info ] [MainThread]: Using profiles dir at /home/guilherme-stefano/.dbt
+[0m10:32:32.117572 [info ] [MainThread]: Using profiles.yml file at /home/guilherme-stefano/.dbt/profiles.yml
+[0m10:32:32.118025 [info ] [MainThread]: Using dbt_project.yml file at /home/guilherme-stefano/Documents/metricFlow/dbt/dbt_project.yml
+[0m10:32:32.118389 [info ] [MainThread]: adapter type: bigquery
+[0m10:32:32.118748 [info ] [MainThread]: adapter version: 1.11.1
+[0m10:32:32.119107 [info ] [MainThread]: Skipping steps before connection verification
+[0m10:32:32.119441 [info ] [MainThread]: Connection:
+[0m10:32:32.119797 [info ] [MainThread]:   method: oauth
+[0m10:32:32.120131 [info ] [MainThread]:   database: project-1ef504b5-47b2-41f7-999
+[0m10:32:32.120459 [info ] [MainThread]:   execution_project: project-1ef504b5-47b2-41f7-999
+[0m10:32:32.120797 [info ] [MainThread]:   schema: metricFlow
+[0m10:32:32.121122 [info ] [MainThread]:   location: US
+[0m10:32:32.121468 [info ] [MainThread]:   priority: interactive
+[0m10:32:32.121831 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m10:32:32.122199 [info ] [MainThread]:   impersonate_service_account: None
+[0m10:32:32.122559 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m10:32:32.122948 [info ] [MainThread]:   job_retries: 1
+[0m10:32:32.123412 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m10:32:32.123781 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m10:32:32.124122 [info ] [MainThread]:   timeout_seconds: 300
+[0m10:32:32.124461 [info ] [MainThread]:   client_id: None
+[0m10:32:32.124840 [info ] [MainThread]:   token_uri: None
+[0m10:32:32.125264 [info ] [MainThread]:   compute_region: None
+[0m10:32:32.125913 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m10:32:32.126462 [info ] [MainThread]:   gcs_bucket: None
+[0m10:32:32.126979 [info ] [MainThread]:   dataproc_batch: None
+[0m10:32:32.127818 [info ] [MainThread]: Registered adapter: bigquery=1.11.1
+[0m10:32:32.278850 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m10:32:32.279295 [debug] [MainThread]: On debug: select 1 as id
+[0m10:32:32.279710 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:32:33.642493 [debug] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=project-1ef504b5-47b2-41f7-999&j=bq:US:06e5e466-e369-47ef-b31f-b4e63ad5d1fe&page=queryresults
+[0m10:32:33.990926 [debug] [MainThread]: SQL status: OK in 0.348 seconds
+[0m10:32:34.279380 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m10:32:34.279897 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:32:34.280384 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </home/guilherme-stefano/Documents/metricFlow/dbt/dbt_project.yml> not found
+
+[0m10:32:34.281038 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 3.4908836, "process_in_blocks": "0", "process_kernel_time": 0.31091, "process_mem_max_rss": "220628", "process_out_blocks": "16", "process_user_time": 3.081202}
+[0m10:32:34.281575 [debug] [MainThread]: Command `dbt debug` failed at 10:32:34.281475 after 3.49 seconds
+[0m10:32:34.281997 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:32:34.282431 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743770bea840>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74376e0a4440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743747765730>]}
+[0m10:32:34.282897 [debug] [MainThread]: Flushing usage events
+[0m10:32:34.907098 [debug] [MainThread]: An error was encountered while trying to flush usage events
